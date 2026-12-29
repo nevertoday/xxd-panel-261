@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 261｜Crayon Memory
+# XXD Panel 261｜Half-Page Pencil Scene · Negative-Space Layout · Inn Guestbook
 
 **Draws not the place itself but the feeling it left: a small memory in coloured pencil and wax pastel.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The original photos show an empty bed and an empty convenience store; on rough paper, they gain a sleeping cat and a girl. The coloured-pencil drawing leaves much of the page untouched, with a few crooked lines of handwritten fragments in the open space.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="The blue bins come closer"><br><strong>The blue bins come closer</strong><br>In the brick-walled corridor image, the original photo shows a long, dark hallway, with two tiny blue bins at the far end. In the illustration, the bins and their reflections are enlarged and filled in, while only a narrow strip of the wall remains on the right. The contrast in scale makes you feel as if you've stepped straight to the end of the corridor.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="The yard framed by blank space"><br><strong>The yard framed by blank space</strong><br>In the sunset yard image, pale green diagonal strokes cluster densely by the fence, then thin out towards the bottom edge. The sky gets just a few pale blue strokes. With open space above and below, even the closely packed houses and trees in the middle don't feel crowded, and the yard feels wide open.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Give each part of the prompt a clear job: solid colour makes a few details catch the eye, while rough-textured paper and handwritten fragments support them. Place the little scene off to one corner, and let the strokes at its edges fade into the paper white.
+
+Copy this line:
+
+> Rough-textured off-white paper, a small scene placed off to one corner, made with dry-brushed coloured pencil and crayon; edge strokes fade into the paper white, with a few handwritten short phrases arranged in the large blank space.
+
+**When to use it:** Try it with an everyday corner you've snapped on the fly: a breakfast table, a fogged-up car window, a yard or an empty corridor.
+
+**Formerly:** Crayon Memory<br>**Keywords:** Crayon memory · Coloured pencil and wax pastel · Naïve hand drawing · Small scale · Negative space · Nostalgic palette
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 261 prompt.
 
-- **What it looks like:** Only the most memorable visual core of the photo remains, its structure simplified, its perspective free to be off and its information incomplete, like a moment kept by memory. It is drawn in coloured pencil and wax pastel: you can see the pencil friction, crayon grain, dry-brush marks, uneven coverage and paper fibres, with loose lines that pause and search. The subject is small and may sit off-centre, against the edge or cropped, in wide negative space. Colours come from the photo and settle into a few quiet, time-worn ones such as misty blue, grey-green, warm off-white, soft brown, pale yellow and muted red. A few small text fragments in any language read like scraps from an old diary or travel notebook.
-- **Keywords:** Crayon memory · Coloured pencil and wax pastel · Naïve hand drawing · Small scale · Negative space · Nostalgic palette
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

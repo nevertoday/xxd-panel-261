@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 261"
   short_description: "半幅彩铅景·负空间构图·民宿留言簿：把照片主体收成彩铅和蜡笔画的小尺度记忆，四周是大片负空间"
-  default_prompt: "Use $xxd-panel-261 to turn my photo into Crayon Memory artwork."
+  default_prompt: "Use $xxd-panel-261 to turn my photo into Half-Page Pencil Scene artwork."
