@@ -1,21 +1,21 @@
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，上下两个区域高度严格1:1，各占画面50%。
+Please turn each photo I upload into a separate, independent high-end design poster. Do not combine multiple photos into one image; output each photo separately. Use an overall 3:4 portrait composition, with the upper and lower sections exactly 1:1 in height, each occupying 50% of the image.
 
-上半部分保留原始照片，保持主体结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术摄影和独立出版物质感。为适配画幅，可以自然扩展天空、地面或环境背景，但不得拉伸、扭曲或改变主体。
+Keep the original photo in the upper section, preserving the subject's structure, realistic texture, natural light and shadow, and original colour mood. Apply only subtle, refined colour grading to give it the quality of art photography and an independent publication. To fit the frame, you may naturally extend the sky, ground, or surrounding background, but do not stretch, distort, or alter the subject.
 
-下半部分提取照片中最具识别性的**主体、轮廓、结构、姿态与叙事关系**，进行独立的艺术化重构。不要复制完整场景，也不要保留所有现实细节，而是围绕原图的**含义、情绪、象征、文化联想与心理张力**，只留下最值得被记住的视觉核心。
+In the lower section, extract the photo's most distinctive **subject, outline, structure, pose and narrative relationships**, then independently reconstruct them artistically. Do not copy the complete scene or retain every real-world detail. Instead, centre the reconstruction on the original image's **meaning, emotion, symbolism, cultural associations and psychological tension**, keeping only the visual core most worth remembering.
 
-将主体转化为 **naive art、minimalist emotional storytelling、nostalgic memory illustration** 风格的手绘画面。通过简化结构、象征化形体、不精准透视和不完整信息，表现一种“被记忆保存下来的片刻”。它不是描绘一个真实地点，而是在表达这个地点带来的感受。
+Turn the subject into a hand-drawn image in the style of **naive art, minimalist emotional storytelling, nostalgic memory illustration**. Use simplified structure, symbolic forms, imprecise perspective, and incomplete information to convey a 'moment preserved by memory'. This is not a depiction of a real place, but an expression of the feeling that place evokes.
 
-构图强调**极端留白与负空间叙事**。主体无需占满画面，可保持小尺度存在于大片空白中，根据主体自身方向、比例和视觉重心自由安排，可偏心、贴边或局部裁切。删除所有非必要背景，让少量形体、留白和情绪共同构成画面，使简单对象也具有故事感。
+Make the composition emphasise **extreme negative space and storytelling through negative space**. The subject does not need to fill the image; it may remain small within a large expanse of blank space. Arrange it freely according to its own direction, proportions, and visual centre of gravity; it may be off-centre, close to an edge, or partially cropped. Remove all unnecessary background, and let a few forms, blank space, and emotion together make up the image, giving even simple objects a sense of story.
 
-画风采用 **colored pencil texture、wax pastel grain、dry brush pigment、textured paper aesthetic**。保留纸张纤维、彩铅摩擦感、蜡笔颗粒、干刷痕迹、不均匀覆盖和轻微手工误差。线条自然、松弛、略带停顿与寻找感，不追求数字化精确。
+Use a style of **coloured pencil texture, wax pastel grain, dry brush pigment, textured paper aesthetic**. Preserve the paper fibres, the friction of coloured pencil, crayon grain, dry-brush marks, uneven coverage, and slight handmade imperfections. Let the lines feel natural and relaxed, with slight pauses and a sense of searching; do not aim for digital precision.
 
-配色从上半部分照片中提取最具情绪价值的颜色重新调制，而不是平均复制。转化为柔和、安静、具有时间感的有限色盘，例如雾蓝、灰绿、暖米白、柔和棕、浅黄和低饱和红等自然综合色。颜色应具有温暖、怀旧、克制的情绪，但避免灰脏、暗沉和过度复古。
+Rework the colours using the most emotionally meaningful hues extracted from the photo in the upper section, rather than reproducing the colours as an average. Turn them into a soft, quiet, time-inflected limited palette, such as misty blue, grey-green, warm off-white, soft brown, pale yellow and muted red, alongside other naturally blended colours. The colours should convey warmth, nostalgia and restraint, while avoiding muddiness, gloom and excessive vintage styling.
 
-文字仅作为下半部分独立版式中的少量编辑元素存在。根据主体、地点、情绪或象征意义自由生成文字碎片，不限制语种。文字像旧日记、旅行手稿或记忆残片，而不是信息说明。使用**细小、克制、略带手工排版误差的编辑字体**，与留白形成关系。
+Text should appear only as a small amount of editorial material in the independent layout in the lower section. Freely generate fragments of text based on the subject, place, mood, or symbolic meaning, with no language restrictions. The text should feel like an old diary, a travel manuscript or a fragment of memory, rather than explanatory copy. Use **small, restrained editorial type with slight handmade typesetting imperfections**, and create a relationship with the blank space.
 
-整体下半部分应像一本保存多年的旧绘本、一页私人视觉日记或一个被遗忘的地方记忆：安静、温暖、孤独、克制，具有时间感和情绪余韵。
+The overall lower section should feel like an old picture book kept for many years, a page from a private visual diary, or a memory of a forgotten place: quiet, warm, solitary, restrained, and carrying a sense of time and lingering emotion.
 
-最终效果不是把照片画得更精美，而是从照片中提炼一个独立成立的美好片刻；即使原始照片普通，也能通过删减、留白和情绪重构，衍生出值得保存的视觉瞬间。
+The final result should not simply make the photo into a more polished drawing; it should distil from it a beautiful moment that stands independently. Even if the original photo is ordinary, subtraction, negative space and emotional reconstruction can turn it into a visual moment worth preserving.
 
-避免上下区域融合、完整复制照片、背景填满、商业儿童插画感、卡通感、数字矢量感、模板化海报感。
+Avoid blending the upper and lower sections, copying the complete photo, filling the background, or giving the image the feel of a commercial children's illustration, a cartoon, digital vector art or a templated poster.
